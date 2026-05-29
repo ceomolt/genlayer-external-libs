@@ -1,0 +1,12 @@
+# GenLayer External API Libraries - Dependencies
+# Install with: pip install -r requirements.txt
+
+# GenLayer SDK
+genlayer-py>=0.18.0
+
+# Testing
+pytest>=7.0.0
+pytest-asyncio>=0.21.0
+
+# Utilities
+python-dotenv>=1.0.0
